@@ -5,8 +5,6 @@
 # ============================================================
 
 # Environment files — contain secrets, API keys, passwords
-.env
-.env.*
 !.env.example
 
 # SQLite database — contains real user data (names, emails, phone numbers, proposals)
@@ -72,8 +70,6 @@ error_log.txt
 
 .DS_Store
 Thumbs.db
-.vscode/settings.json
-.vscode/launch.json
 
 # ============================================================
 # ⚠️  DEPLOYMENT
@@ -85,3 +81,8 @@ Thumbs.db
 # Coverage reports
 /coverage
 .neon
+branch_structure.json
+temp_auto_push.bat
+temp_interactive_push.bat
+.gitignore
+config.bat

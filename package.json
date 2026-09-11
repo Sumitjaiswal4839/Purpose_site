@@ -4,9 +4,9 @@
   "private": true,
   "scripts": {
     "setup-dev": "ts-node scripts/setup-dev.ts",
-    "dev": "next dev",
-    "build": "prisma generate && next build",
-    "start": "next start",
+    "dev": "node init && next dev",
+    "build": "node init && prisma generate && next build",
+    "start": "node init && next start",
     "lint": "eslint",
     "test": "jest"
   },
